@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-github-bg-light: #ffffff;
+  --color-github-bg-dark: #0d1117;
+  --color-github-border-light: #d0d7de;
+  --color-github-border-dark: #30363d;
+  --color-github-text-light: #1f2328;
+  --color-github-text-dark: #e6edf3;
+  --color-github-link: #0969da;
+  --color-github-link-hover: #0a4da4;
+  --color-github-btn-bg: #f6f8fa;
+  --color-github-btn-bg-hover: #f3f4f6;
+}
+
+:root {
+  --bg-primary: var(--color-github-bg-light);
+  --text-primary: var(--color-github-text-light);
+  --border-primary: var(--color-github-border-light);
+}
+
+.dark {
+  --bg-primary: var(--color-github-bg-dark);
+  --text-primary: var(--color-github-text-dark);
+  --border-primary: var(--color-github-border-dark);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  transition: background-color 0.2s, color 0.2s;
+}
+
+@layer base {
+  * {
+    @apply border-github-border-light dark:border-github-border-dark;
+  }
+}

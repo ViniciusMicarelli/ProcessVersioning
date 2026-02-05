@@ -1,0 +1,30 @@
+[project]
+name = "process-versioning"
+version = "0.1.0"
+description = "GitHub para processos"
+requires-python = ">=3.13"
+
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "sqlalchemy",
+  "psycopg[binary]",
+  "pydantic[email]",
+  "python-jose[cryptography]",
+  "asyncpg>=0.31.0",
+  "alembic>=1.18.3",
+  "pymongo>=4.16.0",
+  "authlib",
+  "httpx",
+  "itsdangerous",
+  "python-decouple>=3.8",
+  "python-dotenv>=1.2.1",
+  "passlib==1.7.4",
+  "bcrypt==3.2.2",
+]
+
+[tool.uv]
+dev-dependencies = [
+  "ruff",
+  "pytest",
+]
